@@ -25,4 +25,4 @@ After that I kept working with Macaulay2 on my own time, with some help on the t
 
 ## Linear dynamics
 
-My first taste of research was a course with David Walmsley in spring 2025, where a small group of us worked on a problem in linear dynamics. We studied weighted forward shift operators on directed trees and presented a poster at St. Olaf's Honors Day.
+My first taste of research was a course in linear dynamics with David Walmsley in spring 2025. It was three students and one professor, with a lot of learning and exploring. We studied weighted forward shift operators on directed trees and presented a poster at St. Olaf's Honors Day.
