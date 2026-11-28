@@ -1,0 +1,7 @@
+main:
+  - title: Research
+    url: /research/
+  - title: Talks and posters
+    url: /talks/
+  - title: CV
+    url: /assets/files/cv.pdf

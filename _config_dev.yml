@@ -1,0 +1,3 @@
+# Used only by the preview on your own computer (docker compose up).
+# It makes links like your name in the sidebar open the preview.
+url: http://localhost:4000

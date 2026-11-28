@@ -1,0 +1,56 @@
+# Site settings
+title: Marcus Cassell
+name: Marcus Cassell
+description: Marcus Cassell is a math student at St. Olaf College.
+url: https://marcuscassell.github.io
+baseurl: ""
+locale: en-US
+
+# Theme (https://mmistakes.github.io/minimal-mistakes/)
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+minimal_mistakes_skin: default # others: dark, air, aqua, contrast, dirt, neon, mint, plum, sunrise
+
+atom_feed:
+  hide: true
+
+# Sidebar
+author:
+  name: Marcus Cassell
+  avatar: /assets/images/marcus.jpg
+  bio: Math student at St. Olaf College
+  location: Northfield, MN
+  links:
+    - label: Email
+      icon: fas fa-fw fa-envelope
+      url: mailto:cassel2@stolaf.edu
+    - label: GitHub
+      icon: fab fa-fw fa-github
+      url: https://github.com/MarcusCassell
+    - label: CV
+      icon: fas fa-fw fa-file-pdf
+      url: /assets/files/cv.pdf
+
+footer:
+  links:
+    - label: GitHub
+      icon: fab fa-fw fa-github
+      url: https://github.com/MarcusCassell
+
+# Build settings
+markdown: kramdown
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - docker-compose.yml
+plugins:
+  - jekyll-include-cache
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true

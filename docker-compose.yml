@@ -1,0 +1,18 @@
+# Preview the site on your own computer:
+#   docker compose up
+# Then open http://localhost:4000 (the first run takes a few minutes).
+services:
+  site:
+    image: ruby:3.3
+    working_dir: /site
+    environment:
+      JEKYLL_ENV: production
+    volumes:
+      - .:/site
+      - gems:/usr/local/bundle
+    ports:
+      - "4000:4000"
+    command: ["bash", "-c", "bundle install && bundle exec jekyll serve --host 0.0.0.0 --force_polling --config _config.yml,_config_dev.yml"]
+
+volumes:
+  gems:
