@@ -3,7 +3,7 @@ title: Research
 permalink: /research/
 ---
 
-I did research in computational invariant theory with [Francesca Gandini](https://fragandi.github.io/web/) at St. Olaf. It started in summer 2025 as a full-time research position in her group.
+I did research in computational invariant theory with [Francesca Gandini](https://fragandi.github.io/web/) at St. Olaf. It started in summer 2025 as a full-time research position in her group. The main project ended in May 2026. I am still working on some related things, and next I want to pursue invariant theory in the skew setting.
 
 ## Paper
 
