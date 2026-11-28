@@ -1,7 +1,7 @@
 # Site settings
 title: Marcus Cassell
 name: Marcus Cassell
-description: Marcus Cassell is a math student at St. Olaf College.
+description: Marcus Cassell is a math and physics student at St. Olaf College.
 url: https://marcuscassell.github.io
 baseurl: ""
 locale: en-US
@@ -17,7 +17,7 @@ atom_feed:
 author:
   name: Marcus Cassell
   avatar: /assets/images/marcus.jpg
-  bio: Math student at St. Olaf College
+  bio: Math and physics student at St. Olaf College
   location: Northfield, MN
   links:
     - label: Email

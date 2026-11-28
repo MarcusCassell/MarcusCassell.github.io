@@ -6,7 +6,7 @@ I am a senior at [St. Olaf College](https://www.stolaf.edu/) majoring in mathema
 
 ## Research
 
-I did research in computational invariant theory with [Francesca Gandini](https://fragandi.github.io/web/).
+My undergraduate research was in computational invariant theory, with Francesca Gandini at St. Olaf.
 
 - [Summary](/research/)
 - [Paper](/research/#paper)

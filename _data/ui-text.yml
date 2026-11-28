@@ -1,0 +1,3 @@
+# Text for the sidebar button on phones (the theme default is "Follow")
+en-US:
+  follow_label: "Links"
