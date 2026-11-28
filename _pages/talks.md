@@ -12,4 +12,4 @@ permalink: /talks/
 ## Posters
 
 - Poster on our invariant theory project. CURI poster session, St. Olaf College, 2025.
-- *Weighted Forward Shifts on Directed Trees*, with S. Ebey, K. Hoatson, and D. Walmsley. Spring Research and Honors Day, St. Olaf College, 2025.
+- *Weighted Forward Shifts on Directed Trees*, with S. Ebey, K. Hoatson, and D. Walmsley. Honors Day, St. Olaf College, May 2025.

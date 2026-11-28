@@ -17,7 +17,7 @@ I did research in computational invariant theory with [Francesca Gandini](https:
 
 I have been a teaching assistant since sophomore year, for abstract algebra and discrete math. Abstract algebra is my favorite, so I request it every term.
 
-I also help run the St. Olaf Problem Solving Club and write a problem of the week for the department newsletter.
+I also help run the St. Olaf Problem Solving Club and write problems for the department newsletter's problem of the week.
 
 ## What's new
 
