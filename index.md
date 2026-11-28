@@ -17,16 +17,16 @@ My undergraduate research was in computational invariant theory, with Francesca 
 
 I have been a teaching assistant since sophomore year, for abstract algebra and discrete math. Abstract algebra is my favorite, so I request it every term.
 
-I also help run the St. Olaf Problem Solving Club and write problems for the department newsletter's problem of the week.
+I also help run the St. Olaf Problem Solving Club and write problems for the problem of the week in my department's newsletter.
 
 ## What's new
 
 - **Fall 2026**: I am a TA for abstract algebra and applying to PhD programs in math.
-- **November 2026**: We submitted our paper to the proceedings of the Conference on Commutative Algebra at Primarily Undergraduate Institutions.
-- **August 2026**: My PermutationAction code was merged into the InvariantRing package for Macaulay2.
-- **May 2026**: Our paper is on the [arXiv](https://arxiv.org/abs/2605.19158).
-- **April 2026**: I gave an invited talk at the AMS Spring Central Sectional Meeting in Fargo.
-- **November 2025**: I gave a talk with Sumner Strom at the Midstates undergraduate research symposium at the University of Chicago.
-- **September 2025**: Our research group gave a talk at the Northfield Undergraduate Mathematics Symposium.
-- **Summer 2025**: I started research with Francesca Gandini in St. Olaf's CURI program.
-- **Spring 2025**: Our linear dynamics group presented a poster at St. Olaf's honors day.
+- **November 2026**: My research group submitted our [paper](/research/#paper) to the proceedings of the Conference on Commutative Algebra at Primarily Undergraduate Institutions.
+- **August 2026**: My [PermutationAction code](/research/#software) was merged into InvariantRing, a Macaulay2 package for computing invariants of group actions.
+- **May 2026**: My research group posted our paper, *An algorithm for invariants of elementary abelian groups*, on the [arXiv](https://arxiv.org/abs/2605.19158).
+- **April 2026**: I gave an [invited talk](/talks/) on my research group's algorithm at the AMS Spring Central Sectional Meeting in Fargo, North Dakota.
+- **November 2025**: I gave a talk with Sumner Strom, another student in my research group, at the Midstates undergraduate research symposium at the University of Chicago.
+- **September 2025**: I gave a talk with three others from my research group at the Northfield Undergraduate Mathematics Symposium.
+- **Summer 2025**: I started research in computational invariant theory with Francesca Gandini, through CURI, St. Olaf's summer research program.
+- **Spring 2025**: My group in a linear dynamics research course presented a poster at St. Olaf's Honors Day.
